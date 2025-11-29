@@ -1,0 +1,734 @@
+:root{
+    --warnaBG:#08131B;
+    --warnaDua:#3A9AE4;
+    --warnaTeks:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:var(--warnaBG);
+    color:var(--warnaTeks);
+    font-family: 'Poppins', sans-serif;
+}       
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1.4rem 7%;
+    border-bottom:2px solid var(--warnaTeks); 
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background-color: var(--warnaBG);
+}
+
+.navbar .nav-logo a{
+    color:var(--warnaTeks);
+    font-size:1.8rem;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.navbar .nav-logo {
+    font-family: 'Italianno', cursive;
+    font-size: 20px;
+}
+
+.navbar .nav-item{
+    display:flex;
+    align-items:center;
+    gap:2rem;
+    color:var(--warnaTeks);
+}
+
+.navbar .nav-item a{
+    text-decoration:none;
+    color:var(--warnaTeks);
+    font-size:20px;
+    font-weight:500;
+}
+
+.navbar .nav-item a:hover{
+    color:var(--warnaDua);
+    transition:0.3s;
+    text-shadow: #3A9AE4 1px 1px;
+}
+
+main {
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 120px; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#home,
+#about,
+#skills,
+#contact,
+#project {
+    scroll-margin-top: 120px; 
+}
+
+.hero-content {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    margin-top: -120px; 
+}
+
+.hero-content h1{
+    font-size:5rem;
+    font-weight:600;
+    color:var(--warnaTeks);
+    margin-bottom: 20px;
+}
+
+.hero-content span{
+    font-size:5rem;
+    font-weight:600;
+    color:var(--warnaDua);
+}
+
+.hero-content h2{
+    font-size:2rem;
+    font-weight:600;
+    margin-bottom: 40px;
+}
+
+.hero-content button{
+    padding:15px 40px;
+    border-radius:10px;
+    border: 2px solid var(--warnaDua);
+    outline:none;
+    background-color: transparent;
+    color:var(--warnaDua);
+    font-size:1.2rem;
+    font-weight:600;
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+.hero-content button:hover{
+    background-color:var(--warnaDua);
+    color:var(--warnaTeks);
+}
+
+.hero-about{
+    margin: 150px 0 50px 0; 
+    font-size:1.5rem;
+    color:var(--warnaDua)
+}
+
+.hero-about h1 {
+    margin-bottom: 30px;
+}
+
+
+.hero-teks{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex;
+    font-size:1.2rem;
+    color:var(--warnaTeks);
+    line-height:1.5rem;
+    font-family: 'Times New Roman', Times, serif;
+    border: 2px solid var(--warnaDua);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 0 50px;  
+    box-shadow: 0 0 30px var(--warnaDua);
+    align-items: center;
+}
+
+.hero-teks p{
+    text-align: justify;
+    margin: 0;
+    line-height: 1.8;
+}
+
+.hero-teks img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid var(--warnaDua);
+    box-shadow: 0 0 30px var(--warnaDua);
+}
+
+.cv {
+    width: 150px;
+    border: 2px solid var(--warnaDua);
+    border-radius: 10px;
+    padding: 6px 5px;
+    margin-right: 0px;
+    transition: 0.3s;
+}
+
+.text-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px; 
+    margin-left: 30px;
+}
+
+.cv a {
+    text-decoration: none;
+    color: var(--warnaDua);
+}
+
+.cv:hover {
+    background-color:var(--warnaDua);
+    color:var(--warnaTeks);
+}
+
+.cv:hover a {
+    color: var(--warnaTeks);
+}
+
+.hero-skill {
+    margin-top:120px;
+    padding-top: 60px;
+    font-size:1.5rem;
+    color:var(--warnaDua);
+}
+
+.hero-imgskills {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 60px;
+    justify-content: center;
+    justify-items: center; 
+    align-items: center;
+    margin: 40px auto; 
+    width: fit-content; 
+    margin-top: 40px;
+}
+
+.hero-imgskills i {
+    font-size: 80px;
+    padding: 20px;
+    background-color: #06202C;
+    border-radius: 20px;
+    border: 2px solid var(--warnaDua);
+    box-shadow: 0 0 20px var(--warnaDua);
+    transition: 0.3s;
+}
+
+.hero-imgskills i:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 50px var(--warnaDua);
+}
+
+.hero-project {
+    margin-top:120px;
+    padding-top: 6px;
+    font-size:1.5rem;
+    color:var(--warnaDua)
+}
+
+.project-scroll {
+    display: flex;
+    gap: 100px;
+    padding: 20px;
+    margin-top: 30px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-card {
+    flex: 0 0 calc(25% - 30px); 
+    scroll-snap-align: start;
+    background-color: var(--warnaBG);
+    border-radius: 20px;
+    border: 2px solid var(--warnaDua);
+    box-shadow: 0 0 20px var(--warnaDua);
+    text-align: center;
+    align-items: center;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.project-card h3 {
+    color: var(--warnaDua);
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: var(--warnaTeks);
+    font-size: 0.9rem;
+}
+
+.project-scroll button {
+    padding:10px 40px;
+    margin:20px;
+    border-radius:10px;
+    border: 2px solid var(--warnaDua);
+    outline:none;
+    background-color: transparent;
+    color:var(--warnaDua);
+    font-size:1rem;
+    font-weight:300;
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+.project-scroll button:hover {
+    background-color:var(--warnaDua);
+    color:var(--warnaTeks);
+}
+
+.hero-contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh; 
+    padding-top: 100px;
+    font-size: 1.5rem;
+    color: var(--warnaDua);
+    text-align: center;
+}
+
+.kontak {
+    width: 700px;
+    padding: 40px;
+    border-radius: 20px;    
+    border: 2px solid var(--warnaDua);
+    box-shadow: 0 0 20px var(--warnaDua)
+}
+
+.kontak h1 {
+    text-align: center;
+    color: var(--warnaDua);
+    font-size: 50px;
+    margin-bottom: 30px;  
+}
+
+.input-contact {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    background: transparent;
+    border: 2px solid var(--warnaDua);
+    border-radius: 10px;
+    color: var(--warnaTeks);
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea.input-contact {
+    height: 150px;
+    resize: none;
+}
+
+.btn-submit {
+    width: 200px;
+    padding: 12px 0;
+    display: block;
+    margin: auto;
+    background: transparent;
+    color: var(--warnaDua);
+    border: 2px solid var(--warnaDua);
+    border-radius: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color:var(--warnaDua);
+    color:var(--warnaTeks);
+}
+
+.footer {
+    background-color: var(--warnaBg);  
+    padding: 60px 20px;
+    margin-top: 100px;
+    border-top: 2px solid var(--warnaTeks);
+    display: flex;
+    justify-content: center;   
+}
+
+.footer-content {
+    max-width: 1200px;
+    text-align: center;
+}
+
+.footer-content h2 {
+    color: var(--warnaTeks);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 40px;
+    letter-spacing: 0.5px;
+}
+
+.footer .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;              
+}
+
+.footer .social-icons a {
+    text-decoration: none;
+    color: var(--warnaTeks);
+    font-size: 28px;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .navbar{
+        padding: 1.2rem 5%;
+    }
+
+    .navbar .nav-item{
+        gap: 1.5rem;
+    }
+
+    .navbar .nav-item a{
+        font-size: 18px;
+    }
+
+    main {
+        margin-top: 150px; 
+    }
+
+    .hero-content {
+        height: 100vh;
+        margin-top: -150px;
+    }
+
+    .hero-content h1,
+    .hero-content span{
+        font-size: 3.5rem;
+    }
+
+    .hero-content h2{
+        font-size: 1.5rem;
+    }
+
+    .hero-content button{
+        font-size: 1rem;
+        padding: 12px 30px;
+    }
+
+    .hero-about{
+        margin: 150px 0 50px 0;
+    }
+
+    .hero-teks{
+        flex-direction: column;
+        margin: 0 30px;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .hero-teks p{
+        margin: 0 0 30px 0;
+        text-align: center;
+        font-size: 1.1rem;
+    }
+
+    .hero-teks img{
+        width: 250px;
+        height: 250px;
+    }
+
+    .cv {
+        margin: 30px auto 0;
+    }
+
+    .hero-skill {
+        margin-top: 150px;
+        padding-top: 80px;
+    }
+
+    .hero-imgskills {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+        padding: 0 20px;
+    }
+
+    .hero-imgskills i {
+        font-size: 60px;
+        padding: 15px;
+    }
+
+    .hero-project {
+        margin-top: 150px;
+        padding-top: 80px;
+    }
+
+    .project-scroll {
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px 30px;
+    }
+
+    .project-card {
+        flex: 0 0 auto;
+        width: 80%;
+        max-width: 500px;
+    }
+
+    .kontak {
+        width: 90%;
+        max-width: 600px;
+        padding: 35px;
+    }
+
+    .kontak h1 {
+        font-size: 40px;
+    }
+
+    .footer-content h2 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 767px) {
+    .navbar{
+        flex-direction: column;
+        padding: 1rem 5%;
+        gap: 1rem;
+    }
+
+    .navbar .nav-logo a{
+        font-size: 1.5rem;
+    }
+
+    .navbar .nav-item{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .navbar .nav-item a{
+        font-size: 16px;
+    }
+
+    main {
+        margin-top: 150px; 
+    }
+
+    .hero-content {
+        height: 100vh;
+        margin-top: -150px;
+        padding: 0 15px;
+    }
+
+    .hero-content h1,
+    .hero-content span{
+        font-size: 2.5rem;
+    }
+
+    .hero-content h2{
+        font-size: 1.2rem;
+    }
+
+    .hero-content button{
+        font-size: 0.9rem;
+        padding: 10px 25px;
+    }
+
+    .hero-about{
+        margin: 150px 0 30px 0;
+        font-size: 1.3rem;
+    }
+
+    .hero-teks{
+        flex-direction: column;
+        margin: 0 20px;
+        padding: 20px;
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .text-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .hero-teks p{
+        margin: 0 0 25px 0;
+        text-align: center;
+        line-height: 1.6;
+        font-size: 0.95rem;
+    }
+
+    .hero-teks p br {
+        display: none;
+    }
+
+    .hero-teks img{
+        width: 200px;
+        height: 200px;
+        margin-top: 20px;
+    }
+
+    .cv {
+        width: 140px;
+        margin: auto;
+        padding: 5px;
+    }
+
+    .hero-skill {
+        margin-top: 150px;
+        padding-top: 60px;
+        font-size: 1.3rem;
+    }
+
+    .hero-imgskills {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        padding: 0 15px;
+        margin-top: 30px;
+    }
+
+    .hero-imgskills i {
+        font-size: 45px;
+        padding: 12px;
+    }
+
+    .hero-project {
+        margin-top: 150px;
+        padding-top: 60px;
+        font-size: 1.3rem;
+    }
+
+    .project-scroll {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px 15px;
+    }
+
+    .project-card {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .project-card img {
+        height: 180px;
+    }
+
+    .project-scroll button {
+        padding: 8px 30px;
+        margin: 15px;
+        font-size: 0.9rem;
+    }
+
+    .hero-contact {
+        padding-top: 60px;
+    }
+
+    .kontak {
+        width: 95%;
+        padding: 25px 20px;
+    }
+
+    .kontak h1 {
+        font-size: 32px;
+        margin-bottom: 25px;
+    }
+
+    .input-contact {
+        padding: 12px;
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    textarea.input-contact {
+        height: 120px;
+    }
+
+    .btn-submit {
+        width: 180px;
+        padding: 10px 0;
+        font-size: 18px;
+    }
+
+    .footer {
+        padding: 40px 15px;
+        margin-top: 60px;
+    }
+
+    .footer-content h2 {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .footer .social-icons {
+        gap: 1.5rem;
+    }
+
+    .footer .social-icons a {
+        font-size: 24px;
+    }
+}
+
+@media (min-width: 1025px) {
+    .navbar{
+        padding: 1.4rem 10%;
+    }
+
+    main {
+        margin-top: 150px; 
+    }
+
+    .hero-content {
+        height: 100vh;
+        margin-top: -150px;
+    }
+
+    .hero-teks{
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .hero-imgskills {
+        max-width: 1000px;
+    }
+
+    .project-scroll {
+        max-width: 1400px;
+        flex-wrap: wrap;
+        gap: 50px;
+    }
+
+    .project-card {
+        flex: 0 0 calc(30% - 30px);
+    }
+
+    .kontak {
+        width: 700px;
+    }
+}

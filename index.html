@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <!-- icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- my font Italianno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italianno&family=Rubik+Glitch+Pop&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--icon skills-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+
+    <!-- my css -->
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="nav-logo">
+          <a href="https://www.instagram.com/naufalfazil.portfolio/" target="_blank">NaufalFazil</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="#home">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#skills">My Skills</a>
+          <a href="#project">Projects</a>
+          <a href="#contact">Contact</a> |
+          <a href="https://github.com/naufalfazil" target="_blank" aria-label="GitHub"> <i data-feather="github"></i></a>
+          <a href="https://www.instagram.com/naufalfazil.portfolio/" target="_blank" aria-label="Instagram"> <i data-feather="instagram"></i></a>
+          <a href="https://youtube.com/@fazilnaufal-g5g?si=Z9q7s2MS_9wdqlhC" target="_blank" aria-label="YouTube"> <i data-feather="youtube"></i></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-content" id="home">
+        <h1>
+          Hello, I'm
+          <span>Naufal Fazil</span>
+        </h1>
+        <h2>I'm a Web Developer & UI/UX Designer</h2>
+
+        <a href="#project">  
+          <button>Get Started</button>
+        </a>
+      </section>
+  
+      <section class="hero-about" id="about">
+        <h1>About Me</h1>
+        <div class="hero-teks">
+          <div class="text-box">
+            <p>
+              Saya adalah seorang web developer yang passionate dalam
+              <br />menciptakan website yang menarik dan fungsional. Dengan
+              <br />pengalaman dalam HTML, CSS, JavaScript, dan framework
+              <br />modern, saya siap membantu mewujudkan ide digital Anda.
+            </p>
+            <div class="cv">
+                <a href="./Assset/Biru dan Putih Modern Geometris Lulusan Baru CV Resume Riwayat Hidup A4.pdf" download>Download CV</a>
+            </div>
+          </div>
+
+          <img
+            src="/Assset/AH.jpg" alt="karakter" class="AH"/>
+        </div>
+      </section>
+
+      <section class="hero-skill" id="skills">
+        <h1>My Skills</h1>
+        <div class="hero-imgskills">
+          <i class="devicon-html5-plain colored" aria-label="HTML5"></i>
+          <i class="devicon-css3-plain colored" aria-label="CSS3"></i>
+          <i class="devicon-javascript-plain colored" aria-label="JavaScript"></i>
+          <i class="devicon-typescript-plain colored" aria-label="TypeScript"></i>
+          <i class="devicon-react-original-wordmark colored" aria-label="React"></i>
+          <i class="devicon-python-plain colored" aria-label="Python"></i>
+          <i class="devicon-php-plain colored" aria-label="PHP"></i>
+          <i class="devicon-mysql-plain colored" aria-label="MySQL"></i>       
+          <i class="devicon-cplusplus-plain colored" aria-label="C++"></i>
+          <i class="devicon-laravel-original colored" aria-label="Laravel"></i>
+        </div>
+      </section>
+
+      <section class="hero-project" id="project">
+        <h1>My Projects</h1>
+
+        <div class="project-scroll">
+          <article class="project-card">
+            <img src="/Assset/Logo ig-01.jpg" alt="Project 1" />
+            <h3>Project 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <a href="/Assset/Logo ig-01.jpg" target="_blank">
+              <button>See more</button>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <img src="/Assset/POSTER(tugasddg).jpg" alt="Project 2" />
+            <h3>Project 2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <a href="/Assset/POSTER(tugasddg).jpg" target="_blank">
+              <button>See more</button>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <img src="/Assset/AH.jpg" alt="Project 3" />
+            <h3>Project 3</h3>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <a href="/Assset/AH.jpg" target="_blank">
+              <button>See more</button>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="hero-contact" id="contact">
+        <div class="kontak">
+          <h1>Contact Me</h1>
+          <form action="https://formspree.io/f/xldzkkov" method="POST">
+            <input type="text" name="Nama" class="input-contact" placeholder="Your Name..." required>
+            <input type="email" name="Email" class="input-contact" placeholder="Your Email..." required>
+            <textarea name="Pesan" class="input-contact" placeholder="Your Message..." required></textarea>
+            <input type="hidden" name="_format" value="plain">
+            <button type="submit" class="btn-submit">Submit</button>
+          </form>       
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <h2>Let's Contact To My Social Media</h2>
+        <div class="social-icons">
+          <a href="https://github.com/naufalfazil" target="_blank" aria-label="GitHub"> <i data-feather="github"></i></a>
+          <a href="https://www.instagram.com/naufalfazil.portfolio/" target="_blank" aria-label="Instagram"> <i data-feather="instagram"></i></a>
+          <a href="https://youtube.com/@fazilnaufal-g5g?si=Z9q7s2MS_9wdqlhC" target="_blank" aria-label="YouTube"> <i data-feather="youtube"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      feather.replace();  
+    </script>
+
+    <script src="/script/index.js"></script>
+  </body>
+</html>
